@@ -1,0 +1,59 @@
+body{background-image:url(background\ 1.jpg);
+    background-size:cover;
+    
+}
+.heading-list {
+    display: flex;
+    border-radius: 20px;
+    width: 100%;
+    
+    gap: 20px;
+    color: cadetblue;
+    background-color: antiquewhite;
+}
+.heading-list h2:nth-child(1){
+    margin-left: 100px;
+    font-style: italic;
+}
+
+.heading-list h2:nth-child(2) {
+    margin-left:500px;
+    color: azure;
+    
+}
+.heading-list h2:nth-child(5) {
+    margin-left:auto;
+    color: rgb(142, 134, 162);
+    margin-right:20px;
+}
+
+.center{
+    background-image: url(lighthouse.webp);
+    width: 100%;
+    height: 100vh;
+    border-radius: 20px;
+    background-size:contain;
+
+}
+.center img{
+    height: 500px;
+    width: 500px;
+    margin-left: 50px;
+    margin-top: 50px;
+    border-radius: 20px;
+    border: 2px solid white;
+}
+.center1{
+    background-color: rgb(34, 57, 57);
+    width: 100vw;
+    height: 100vh;
+}
+#Bottom{
+    background-color: blanchedalmond;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 10px;
+
+}
