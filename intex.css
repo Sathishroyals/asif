@@ -13,7 +13,7 @@ body {
     
     gap: 20px;
     color: cadetblue;
-    background-color: antiquewhite;
+    background-color: rgb(187, 116, 23);
     box-sizing: border-box;
 }
 .heading-list h2:nth-child(1){
@@ -203,4 +203,12 @@ body {
     margin:0px;
     border: 1px solid rgb(255, 255, 255);
     
+}
+a{
+    color: blanchedalmond;
+    text-decoration: none;
+    transition: ease-in-out;
+}
+a :hover{
+    color:orange;
 }
