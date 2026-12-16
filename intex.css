@@ -64,44 +64,106 @@ body {
     
 }
 
-#introduction{
+
+
+#introduction {
     color: aliceblue;
-    width: 50vw;
-    margin-left: 100px;
-    background-color: rgb(3, 31, 92);
-    margin-top: 20vh;
+    width: 40vw;
+    margin-left: 50px;
+    margin-top: 10vh;
     position: relative;
-    border-radius: 10px;
-    border: 2px solid snow;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    /* Liquid glass background */
+    background: rgba(225, 225, 225, 0.08);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    /* Glass border */
+    border-radius: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+
+    /* Glass shadow */
     box-shadow: 5px 5px 10px rgb(65, 52, 52);
+
+    z-index: 1;
 }
+
+/* Animated RGB glow */
+#introduction::before {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    border-radius: 22px;
+    background: linear-gradient(
+        45deg,
+        rgb(235, 218, 218),
+        blue,
+        cyan,
+        rgb(0, 247, 255),
+        rgb(0, 47, 255)
+    );
+
+    background-size: 400%;
+    z-index: -1;
+
+    filter: blur(12px);
+    animation: rgb 5s linear infinite;
+}
+
+@keyframes rgb {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+
 #about{
     color: aliceblue;
-    width: 50vw;
-    margin-left: 100px;
-    background-color: rgb(3, 31, 92);
-    
+    width: 40vw;
+    margin-left: 50px;
+    margin-top: 10vh;
     position: relative;
-    border-radius: 10px;
-    border: 2px solid snow;
-    box-shadow: 5px 5px 10px rgb(65, 52, 52);
-    
-    display: flex;
     flex-direction:column;
+    align-items: center;
+
+    /* liquid glass background */
+    background: rgba(225,225,225,0.08);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    /* glass border */
+    border-radius: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+
+    /* glass shadow */
+    box-shadow: 5px 5px 10px rgb(65, 52, 52);
+    display: flex;
+    
 
 }
 #shortfilm {
     color: aliceblue;
     width: 90%;
     min-height: 450px;
-    margin: 10vh auto;
-
-   background-color: rgb(82, 141, 121);
-
-    border-radius: 10px;
-    border: 2px solid snow;
-    box-shadow: 5px 5px 10px rgb(65, 52, 52);
-
+    margin-top: 10vh;
+    margin-left: 5vw;
+    
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -109,6 +171,16 @@ body {
     gap: 30px;
     padding: 25px;
     box-sizing: border-box;
+
+/* Liquid glass background */
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    /* Glass shadow */
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.25),
+        inset 0 1px 1px rgba(255, 255, 255, 0.3);
 }
 
 /* Left side text */
@@ -129,17 +201,29 @@ body {
     line-height: 1.6;
 }
 
+
 /* Right side poster */
 #poster {
     width: 50%;
 }
 
 #poster img {
-    width: 100%;
+    width: 90%;
     height: 400px;
     object-fit: contain;
     border-radius: 10px;
+
+    transition: width 2s ease-in-out,
+                height 2s ease-in-out,
+                border-radius 2s ease-in-out;
 }
+
+#poster img:hover {
+    width: 100%;
+    height: 450px;
+    border-radius: 5px;
+}
+
 
 
 
@@ -147,46 +231,67 @@ body {
     color: aliceblue;
     width: 50vw;
     margin-left: 100px;
-    background-color: rgb(3, 31, 92);
-    
     position: relative;
-    border-radius: 10px;
-    border: 2px solid snow;
-    box-shadow: 5px 5px 10px rgb(65, 52, 52);
-    
     display: flex;
     flex-direction:column;
+    margin-top: 10vh;
+
+    /* liquid glass background */
+    background: rgba(225,225,225,0.08);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    /* glass border */
+    border-radius: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+
+    /* glass shadow */
+    box-shadow: 5px 5px 10px rgb(65, 52, 52);
 }
 
 #performance{
-    color: aliceblue;
+    color: rgb(56, 118, 172);
     width: 50vw;
     margin-left: 100px;
-    background-color: rgb(3, 31, 92);
-    
     position: relative;
-    border-radius: 10px;
-    border: 2px solid snow;
-    box-shadow: 5px 5px 10px rgb(65, 52, 52);
-    
     display: flex;
     flex-direction:column;
+    margin-top: 20vh;
 
+    /* liquid glass background */
+    background:  rgba(99, 46, 46, 0.08);
+
+    /* glass border */
+    border-radius: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+
+    /* glass shadow */
+    box-shadow: 5px 5px 10px rgb(187, 116, 23);
 }
 
 #Range{
     color: aliceblue;
     width: 50vw;
     margin-left: 100px;
-    background-color: rgb(3, 31, 92);
-    
+    margin-top: 10vh;
     position: relative;
-    border-radius: 10px;
-    border: 2px solid snow;
-    box-shadow: 5px 5px 10px rgb(65, 52, 52);
-    
     display: flex;
     flex-direction:column;
+
+    /* liquid glass background */
+    background: rgba(225,225,225,0.08);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    /* glass border */
+    border-radius: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+
+    /* glass shadow */
+    box-shadow: 5px 5px 10px rgb(65, 52, 52);
+
+    
+
 }    
 
 #Bottom{
